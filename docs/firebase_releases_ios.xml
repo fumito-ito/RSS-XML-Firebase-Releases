@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Firebase Release Notes - Ios</title><link>https://firebase.google.com/support/release-notes/ios</link><description>Latest updates and release notes for Firebase Ios.</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Tue, 01 Dec 2026 05:26:17 +0000</lastBuildDate><item><title>SDK Version 3.3.0 - June 29, 2016</title><link>https://firebase.google.com/support/release-notes/ios#sdk_version_330_-_june_29_2016</link><description>&lt;h3 data-text="Analytics" id="analytics_26" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Firebase Release Notes - Ios</title><link>https://firebase.google.com/support/release-notes/ios</link><description>Latest updates and release notes for Firebase Ios.</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Wed, 02 Dec 2026 01:01:57 +0000</lastBuildDate><item><title>SDK Version 3.3.0 - June 29, 2016</title><link>https://firebase.google.com/support/release-notes/ios#sdk_version_330_-_june_29_2016</link><description>&lt;h3 data-text="Analytics" id="analytics_26" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; You can now attribute AdWords app conversions from search and
 display web clicks on Safari using
 &lt;a href="https://developer.apple.com/library/ios/documentation/SafariServices/Reference/SFSafariViewController_Ref/"&gt;&lt;code dir="ltr" translate="no"&gt;SFSafariViewController&lt;/code&gt;&lt;/a&gt;, an iOS API that supports data sharing between apps and the Safari browser on
@@ -910,8 +910,8 @@ full call stack while debugging.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Firebase Core" id="firebase_core" tabindex="-1"&gt;Firebase Core&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; Removed deprecated methods.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed UIKit import from FIRApp.h.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="ab-testing" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;span class="notranslate"&gt;Firebase &lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt; is now available for managing your
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="a⁠b-testing" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;span class="notranslate"&gt;Firebase A/⁠B Testing&lt;/span&gt; is now available for managing your
 experiments. For more information, see the &lt;a href="/docs/ab-testing"&gt;documentation&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Analytics" id="analytics_7" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Minor bug fixes.&lt;/li&gt;
@@ -1152,8 +1152,8 @@ cloud text recognition API.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where &lt;code dir="ltr" translate="no"&gt;get(source:.Cache&lt;/code&gt;) could throw an
 "unrecognized selector" error if the SDK has previously cached the
 non-existence of the document. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/1632"&gt;#1632&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="firebase-in-app-messaging_1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt; is now available in the Firebase SDK for iOS.
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="firebase-in‑app-messaging_1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt; is now available in the Firebase SDK for iOS.
 For more information, &lt;a href="/docs/in-app-messaging"&gt;see the documentation&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="InstanceID" id="instanceid_34" tabindex="-1"&gt;InstanceID&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue with checkin not caching properly on app start.
@@ -1215,7 +1215,7 @@ CocoaPods error. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/1845
 &lt;/ul&gt;&lt;h3 data-text="Dynamic Links" id="dynamic-links_3" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt; is now open source and delivered as a source pod.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/1842"&gt;#1842&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="firebase-in-app-messaging" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="firebase-in‑app-messaging" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Released a new open source SDK called
 &lt;code dir="ltr" translate="no"&gt;FirebaseInAppMessagingDisplay&lt;/code&gt; that separates UI functionality out of
 &lt;code dir="ltr" translate="no"&gt;FirebaseInAppMessaging&lt;/code&gt;, enabling custom UI implementations.&lt;/li&gt;
@@ -1450,7 +1450,7 @@ any impact on developers using &lt;span class="notranslate"&gt;Cloud Firestore&l
 &lt;/ul&gt;&lt;h3 data-text="Dynamic Links" id="dynamiclinks_v5-18-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Added return call validation for &lt;code dir="ltr" translate="no"&gt;sysctlbyname&lt;/code&gt;.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/2394"&gt;#2394&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v5-18-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v5-18-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Allow developers to programmatically register a delegate for
 updates on in-app engagement (impression, click, display errors).
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/2354"&gt;#2354&lt;/a&gt;).&lt;/li&gt;
@@ -1504,8 +1504,8 @@ in this release.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Dynamic Links" id="dynamiclinks_v5-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Fixed an issue with certain Analytics attribution parameters not being recorded on an app install.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/2462"&gt;#2462&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v5-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash that occurred when integrating &lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v5-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash that occurred when integrating &lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;
 into NativeScript apps.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v5-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added community support for tvOS.
@@ -1582,7 +1582,7 @@ build time.
 &lt;/ul&gt;&lt;h3 data-text="Analytics" id="analytics_v6-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for programmatically indicating that a user’s
 future Analytics data should not be used for personalized advertising.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v6-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v6-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed &lt;code dir="ltr" translate="no"&gt;FIR&lt;/code&gt; prefixes from Swift APIs to match the rest of
 the Firebase SDKs.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/1779"&gt;#1779&lt;/a&gt;).&lt;/li&gt;
@@ -1617,7 +1617,7 @@ given collection ID using the &lt;code dir="ltr" translate="no"&gt;Firestore.col
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added community support for tvOS.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v6-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Updated to depend on the latest FirebaseCore SDK.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Updated to depend on the latest FirebaseCore SDK.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="InstanceID" id="instanceid_v6-0-0" tabindex="-1"&gt;InstanceID&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; Remove deprecated &lt;code dir="ltr" translate="no"&gt;token&lt;/code&gt; method. Use &lt;code dir="ltr" translate="no"&gt;instanceIDWithHandler:&lt;/code&gt; instead.
@@ -1672,7 +1672,7 @@ using NSFileProtectionComplete. Note that Firestore does not support operating
 in this mode--nearly all API calls will cause crashes while file protection is
 enabled. This change just prevents a crash when Firestore is idle.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/2846"&gt;#2846&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; We fixed an issue with messages not showing from custom analytics
 event trigger
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/2981"&gt;#2981&lt;/a&gt;).&lt;/li&gt;
@@ -1698,7 +1698,7 @@ lowercase, e.g. from &lt;code dir="ltr" translate="no"&gt;TranslateLanguage.EN&l
 &lt;/ul&gt;</description></item><item><title>Version 6.2.0 - June 4, 2019</title><link>https://firebase.google.com/support/release-notes/ios#version_620_-_june_4_2019</link><description>&lt;h3 data-text="Authentication" id="auth_v6-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Authentication&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where users could not link email providers via email links.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3030"&gt;#3030&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for card in-app messages
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/2947"&gt;#2947&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added direct triggering (via FIAM SDK) of in-app messages
@@ -1734,7 +1734,7 @@ and call sqlite3_prepare_v3 for iOS 12+.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added &lt;code dir="ltr" translate="no"&gt;clearPersistence()&lt;/code&gt;, which clears the persistent storage
 including pending writes and cached documents. This is intended to help
 write reliable tests (&lt;a href="//github.com/firebase/firebase-js-sdk/issues/449"&gt;#449&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Simplified startup by only scheduling server contact if logs are
 present (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/3101"&gt;#3101&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="InstanceID" id="instanceid_v6-3-0" tabindex="-1"&gt;InstanceID&lt;/h3&gt;&lt;ul&gt;
@@ -1821,7 +1821,7 @@ actually be &lt;code dir="ltr" translate="no"&gt;NSNotFound&lt;/code&gt; when do
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3298"&gt;#3298&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Failed transactions now return the failure from the last attempt,
 instead of &lt;code dir="ltr" translate="no"&gt;ABORTED&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed issue with messages triggered on app launch not displaying
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/3237"&gt;#3237&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed bug with body text color for card messages
@@ -1884,7 +1884,7 @@ tvOS (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3459"&gt;#3459&l
 is enabled (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3437"&gt;#3437&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Open-sourced the Firebase Core Diagnostics SDK
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3129"&gt;#3129&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v6-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v6-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Initial Open Source (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3507"&gt;#3507&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Analytics" id="analytics_v6-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for monitoring launches of new features via Firebase
@@ -1921,7 +1921,7 @@ also need to specify a namespace (&lt;code dir="ltr" translate="no"&gt;"http://&
 &lt;/ul&gt;</description></item><item><title>Version 6.7.1 - August 23, 2019</title><link>https://firebase.google.com/support/release-notes/ios#version_671_-_august_23_2019</link><description>&lt;h3 data-text="Cloud Firestore" id="firestore_v6-7-1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash that would happen when changing networks or going from
 online to offline (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3661"&gt;#3661&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 6.8.0 - September 5, 2019</title><link>https://firebase.google.com/support/release-notes/ios#version_680_-_september_5_2019</link><description>&lt;h3 data-text="A/B Testing" id="abtesting_v6-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 6.8.0 - September 5, 2019</title><link>https://firebase.google.com/support/release-notes/ios#version_680_-_september_5_2019</link><description>&lt;h3 data-text="A/⁠B Testing" id="abtesting_v6-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an Analyzer issue (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3622"&gt;#3622&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Dynamic Links" id="dynamiclinks_v6-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Removed references to UIWebView to comply with App Store Submission warning (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3722"&gt;#3722&lt;/a&gt;).&lt;/li&gt;
@@ -1936,7 +1936,7 @@ writes are acknowledged by the Firestore backend.&lt;/li&gt;
 the instance, releasing any held resources. Once it completes, you can
 optionally call &lt;code dir="ltr" translate="no"&gt;clearPersistence()&lt;/code&gt; to wipe persisted Firestore data
 from disk.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Undeprecated initializer for FIRInAppMessagingAction so it can be
 used going forward in custom UI display (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3545"&gt;#3545&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="InstanceID" id="instanceid_v6-8-0" tabindex="-1"&gt;InstanceID&lt;/h3&gt;&lt;ul&gt;
@@ -1985,7 +1985,7 @@ used going forward in custom UI display (&lt;a href="//github.com/firebase/fireb
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3729"&gt;#3729&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed "expiclitlySet" typo
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3853"&gt;#3853&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v6-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v6-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an Analyzer issue
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3622"&gt;#3622&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Analytics" id="analytics_v6-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -2003,7 +2003,7 @@ federated providers.
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added an &lt;code dir="ltr" translate="no"&gt;addSnapshotsInSyncListener()&lt;/code&gt; method to
 &lt;code dir="ltr" translate="no"&gt;FIRFirestore&lt;/code&gt; that notifies you when all your snapshot listeners are
 in sync with each other.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for UIScene-based application lifecycle
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3927"&gt;#3927&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed storyboard layout error in Xcode 11
@@ -2216,7 +2216,7 @@ FirebaseInAppMessaging when GoogleTagManager is also present
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix crash due to object deallocation on app launch (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4308"&gt;#4308&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal improvements.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Issues with nullability in card message (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4435"&gt;#4435&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Unit test failure with OCMock 3.5.0 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4420"&gt;#4420&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Crash in test on device error flow (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4446"&gt;#4446&lt;/a&gt;).&lt;/li&gt;
@@ -2260,7 +2260,7 @@ requests where some of the requests were not monitored after iOS 13.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-15-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added a &lt;code dir="ltr" translate="no"&gt;limit(toLast:)&lt;/code&gt; query operator, which returns the last
 matching documents up to the given limit.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-15-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-15-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Issues with nullability in card message (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4435"&gt;#4435&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Unit test failure with OCMock 3.5.0 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4420"&gt;#4420&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Crash in test on device error flow (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4446"&gt;#4446&lt;/a&gt;).&lt;/li&gt;
@@ -2304,7 +2304,7 @@ that share their files with the iOS Files app. &lt;strong&gt;Important&lt;/stron
 data is migrated, downgrading to an older version of the SDK will cause the
 user to appear to lose data, since older versions of the SDK can't read data
 from the new location (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/843"&gt;#843&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-16-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-16-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Consolidated backend and UI SDKs under &lt;code dir="ltr" translate="no"&gt;FirebaseInAppMessaging&lt;/code&gt;. Developers should remove &lt;code dir="ltr" translate="no"&gt;pod Firebase/InAppMessagingDisplay&lt;/code&gt; and only use &lt;code dir="ltr" translate="no"&gt;pod Firebase/InAppMessaging&lt;/code&gt; in their Podfile.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;FIRIAMDefaultDisplayImpl&lt;/code&gt; is no longer public.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;FirebaseInAppMessagingDisplay&lt;/code&gt; is now deprecated and should be removed from developers' Podfiles.&lt;/li&gt;
@@ -2338,7 +2338,7 @@ symbol errors in the 6.14.0 through 6.16.0 binary release distributions (&lt;a h
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a misuse of &lt;code dir="ltr" translate="no"&gt;dispatch_once&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-18-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Improved performance of queries with large result sets.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-18-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-18-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for data bundles for in-app messages. Data bundles are additional key-value pairs that can be sent along with an in-app message (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4922"&gt;#4922&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="InstanceID" id="instanceid_v6-18-0" tabindex="-1"&gt;InstanceID&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed unused files (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4881"&gt;#4881&lt;/a&gt;).&lt;/li&gt;
@@ -2352,7 +2352,7 @@ symbol errors in the 6.14.0 through 6.16.0 binary release distributions (&lt;a h
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Added an Apple platform flag (ios/macos/watchos/etc.) to &lt;code dir="ltr" translate="no"&gt;firebaseUserAgent&lt;/code&gt;.
 The information will be used to support product decisions related to Apple platforms,
 e.g. prioritizing watchOS support, etc. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4939"&gt;#4939&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v6-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v6-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added completion handler for &lt;code dir="ltr" translate="no"&gt;FIRExperimentController's&lt;/code&gt; &lt;code dir="ltr" translate="no"&gt;updateExperimentsWithServiceOrigin&lt;/code&gt; method.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-deprecated"&gt;&lt;/span&gt; Deprecated &lt;code dir="ltr" translate="no"&gt;FIRExperimentController.updateExperiments(serviceOrigin:events:policy:lastStartTime:payloads:)&lt;/code&gt;.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added &lt;code dir="ltr" translate="no"&gt;FIRExperimentController.validateRunningExperiments(serviceOrigin:runningExperimentPayloads:)&lt;/code&gt;, allowing callers to expire experiments that are no longer running.&lt;/li&gt;
@@ -2368,7 +2368,7 @@ if a plist key was missing
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Firestore should now recover its connection to the server more
 quickly after returning from the background (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4905"&gt;#4905&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added SDK support for A/B testing in-app messages.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v6-19-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal code changes (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4934"&gt;#4934&lt;/a&gt;).&lt;/li&gt;
@@ -2452,7 +2452,7 @@ distributions.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Dynamic Links" id="dynamiclinks_v6-21-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed Catalyst build - removed deprecated unused Apple framework
 dependencies (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5139"&gt;#5139&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-21-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-21-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed display issue with banner messages on iPad Pro 11" (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4714"&gt;#4714&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed 400 errors from backend due to a bug in the Instance ID SDK (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/3887"&gt;#3887&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal change in in-app message A/B test flow (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5078"&gt;#5078&lt;/a&gt;).&lt;/li&gt;
@@ -2472,7 +2472,7 @@ calling &lt;code dir="ltr" translate="no"&gt;resetAnalyticsData&lt;/code&gt;.&lt
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Increased network timeout for symbol uploads to improve reliability on limited internet connections (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5228"&gt;#5228&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-22-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal changes.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-22-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-22-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Internal fixes for test apps (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5171"&gt;#5171&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="InstanceID" id="instanceid_v6-22-0" tabindex="-1"&gt;InstanceID&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed provisioning profile location for catalyst (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5048"&gt;#5048&lt;/a&gt;).&lt;/li&gt;
@@ -2505,7 +2505,7 @@ instructions&lt;/a&gt;
 without transactions.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-23-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal improvements for future C++ and Unity support.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-23-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-23-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where GoogleUtilities wasn't explicitly listed as a dependency (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5282"&gt;#5282&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Installations" id="installations_v6-23-0" tabindex="-1"&gt;Installations&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Keychain key-value storage refactored to &lt;code dir="ltr" translate="no"&gt;GoogleUtilities&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5329"&gt;#5329&lt;/a&gt;).&lt;/li&gt;
@@ -2539,7 +2539,7 @@ will perform when resolving inconsistencies in the local cache
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Upgraded gRPC-C++ to 1.28.0 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/4994"&gt;#4994&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Firestore will now send Auth credentials to the Firestore Emulator
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5072"&gt;#5072&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-24-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-24-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where GoogleUtilities wasn't explicitly listed as a
 dependency (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5282"&gt;#5282&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v6-24-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -2562,7 +2562,7 @@ Objective-C or Swift users.&lt;/li&gt;
 &lt;/ul&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Renamed the misspelled &lt;code dir="ltr" translate="no"&gt;FirestoreDecodingError.fieldNameConfict&lt;/code&gt; to
 &lt;code dir="ltr" translate="no"&gt;fieldNameConflict&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5520"&gt;#5520&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-25-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-25-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where clicks were counted for messages with no action URL (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5564"&gt;#5564&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v6-25-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Updated an error case with a failure reason to give more details on the error (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5511"&gt;#5511&lt;/a&gt;).&lt;/li&gt;
@@ -2583,7 +2583,7 @@ in the 360 version of Google Analytics.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal improvements for future C++ and Unity support. Includes a
 breaking change for the Firestore C++ Alpha SDK, but does not affect
 Objective-C or Swift users.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-26-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-26-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed log message for in-app messaging test on device flow (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5680"&gt;#5680&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Installations" id="installations_v6-26-0" tabindex="-1"&gt;Installations&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; macOS Keychain storage now uses a unique (per app) Keychain Service name to isolate Keychain items for different macOS applications.
@@ -2620,7 +2620,7 @@ version update and why there may not be another specific release note.&lt;/li&gt
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-27-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue that may have prevented the client from connecting
 to the backend immediately after a user signed in.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-27-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-27-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Standardize FirebaseCore import headers (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5758"&gt;#5758&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Installations" id="installations_v6-27-0" tabindex="-1"&gt;Installations&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Standardize FirebaseCore import headers (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5758"&gt;#5758&lt;/a&gt;).&lt;/li&gt;
@@ -2644,7 +2644,7 @@ AdSupport.framework
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Added thread safety to &lt;code dir="ltr" translate="no"&gt;[FIROptions defaultOptions]&lt;/code&gt; method (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5915"&gt;#5915&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Updated GoogleUtilities and GoogleDataTransport imports. The GoogleDataTransportCCTSupport
 dependency should no longer be linked along with Firebase (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5824"&gt;#5824&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v6-28-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v6-28-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed Protobuf dependency (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5890"&gt;#5890&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Authentication" id="auth_v6-28-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Authentication&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Functionally neutral source reorganization for preliminary Swift Package Manager support (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5856"&gt;#5856&lt;/a&gt;).&lt;/li&gt;
@@ -2667,7 +2667,7 @@ process for old documents in the cache happened to run during a LevelDB
 compaction (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5881"&gt;#5881&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v6-28-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Functionally neutral source reorganization (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5858"&gt;#5858&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-28-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-28-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an inaccurate doc comment in &lt;code dir="ltr" translate="no"&gt;InAppMessagingDisplay&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5972"&gt;#5972&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Installations" id="installations_v6-28-0" tabindex="-1"&gt;Installations&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Functionally neutral source reorganization (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5832"&gt;#5832&lt;/a&gt;).&lt;/li&gt;
@@ -2695,7 +2695,7 @@ called back on the main thread by default.&lt;/li&gt;
 fix in FirebasePerformance 3.2.1. Zip file users can access the fix with
 version 6.28.2.&lt;/p&gt;&lt;h3 data-text="Performance Monitoring" id="performance_v6-28-1-hotfix" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Performance Monitoring&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue that caused the majority of events to not be processed. This release is identical to v3.1.11.&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 6.28.2 - July 21, 2020</title><link>https://firebase.google.com/support/release-notes/ios#version_6282_-_july_21_2020</link><description>&lt;p&gt;Zip file released containing FirebasePerformance 3.2.1.&lt;/p&gt;</description></item><item><title>Version 6.29.0 - July 28, 2020</title><link>https://firebase.google.com/support/release-notes/ios#version_6290_-_july_28_2020</link><description>&lt;h3 data-text="A/B Testing" id="abtesting_v6-29-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 6.28.2 - July 21, 2020</title><link>https://firebase.google.com/support/release-notes/ios#version_6282_-_july_21_2020</link><description>&lt;p&gt;Zip file released containing FirebasePerformance 3.2.1.&lt;/p&gt;</description></item><item><title>Version 6.29.0 - July 28, 2020</title><link>https://firebase.google.com/support/release-notes/ios#version_6290_-_july_28_2020</link><description>&lt;h3 data-text="A/⁠B Testing" id="abtesting_v6-29-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Functionally neutral source reorganization for preliminary Swift Package Manager support (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6016"&gt;#6016&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Analytics" id="analytics_v6-29-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Added support for manually logging screen views with
@@ -2713,7 +2713,7 @@ with Boolean value &lt;code dir="ltr" translate="no"&gt;NO&lt;/code&gt; to your 
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a segmentation fault that could occur when writing crash contexts to disk (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6048"&gt;#6048&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-29-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal improvements for future C++ and Unity support.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-29-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-29-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an inaccurate doc comment in &lt;code dir="ltr" translate="no"&gt;InAppMessagingDisplay&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5972"&gt;#5972&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Functionally neutral source reorganization for preliminary Swift Package Manager support (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6013"&gt;#6013&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="InstanceID" id="instanceid_v6-29-0" tabindex="-1"&gt;InstanceID&lt;/h3&gt;&lt;ul&gt;
@@ -2731,7 +2731,7 @@ FirebaseRemoteConfig, FirebaseStorage, and GoogleDataTransport.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where the log level set by &lt;code dir="ltr" translate="no"&gt;FirebaseConfiguration&lt;/code&gt; is
 overwritten (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5704"&gt;#5704&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal code cleanup.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v6-30-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v6-30-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Functionally neutral source reorganization for preliminary Swift Package Manager support (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6016"&gt;#6016&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Authentication" id="auth_v6-30-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Authentication&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix bug where multiple keychain entries would result in user persistence failure (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/5906"&gt;#5906&lt;/a&gt;).&lt;/li&gt;
@@ -2786,7 +2786,7 @@ testers. For more details, visit
 Manager support.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v6-31-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal improvements for future C++ and Unity support.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v6-31-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v6-31-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Functionally neutral import and header refactor to enable Swift Package
 Manager support.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Installations" id="installations_v6-31-0" tabindex="-1"&gt;Installations&lt;/h3&gt;&lt;ul&gt;
@@ -2926,7 +2926,7 @@ APIs (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6572"&gt;#6572&l
 is appended to the product name.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added global function &lt;code dir="ltr" translate="no"&gt;FirebaseVersion()&lt;/code&gt; (or &lt;code dir="ltr" translate="no"&gt;FIRFirebaseVersion()&lt;/code&gt; for ObjC users) to access the Firebase
 installation version.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v7-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v7-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; Removed &lt;code dir="ltr" translate="no"&gt;FIRExperimentController.updateExperiments(serviceOrigin:events:policy:lastStartTime:payloads:)&lt;/code&gt;, which was deprecated (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6543"&gt;#6543&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="App Distribution" id="appdistribution_v7-0-0" tabindex="-1"&gt;App Distribution&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Updated error log for non-200 API service calls.&lt;/li&gt;
@@ -2984,7 +2984,7 @@ property wrapper. This never actually worked because &lt;code dir="ltr" translat
 &lt;li&gt;&lt;p&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed the minimum supported Swift version to be 4.1. This was already
 effectively the case because the code made use of Swift 4.1 features without
 documenting this requirement.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v7-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v7-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; Removed deprecated elements of In-App Messaging API.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Installations" id="installations_v7-0-0" tabindex="-1"&gt;Installations&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; Removed global variable &lt;code dir="ltr" translate="no"&gt;FIRInstallationsVersionStr&lt;/code&gt;.
@@ -3085,7 +3085,7 @@ products (Analytics, Performance, zip file, and Carthage distributions).&lt;/li&
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v7-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash that could happen when the SDK encountered invalid
 data during garbage collection (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6721"&gt;#6721&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v7-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v7-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed default display bug in apps that don't use &lt;code dir="ltr" translate="no"&gt;UISceneDelegate&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6803"&gt;#6803&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Storage" id="storage_v7-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Storage&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Verify block is still alive before calling it in task callbacks (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7051"&gt;#7051&lt;/a&gt;).&lt;/li&gt;
@@ -3108,7 +3108,7 @@ support detailed
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Add multi-tenancy support for email link sign-in (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7246"&gt;#7246&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Crashlytics" id="crashlytics_v7-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Crashlytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed obsolete crash reporting mechanism from the SDK (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7076"&gt;#7076&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v7-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v7-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed default display bug in apps that don't use &lt;code dir="ltr" translate="no"&gt;UISceneDelegate&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6803"&gt;#6803&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="InstanceID" id="instanceid_v7-4-0" tabindex="-1"&gt;InstanceID&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Added a check on whether the default token has been changed by Messaging before writing to the InstanceID keychain storage (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7223"&gt;#7223&lt;/a&gt;).&lt;/li&gt;
@@ -3139,7 +3139,7 @@ regardless of how many FieldValue transformations are attached.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where using &lt;code dir="ltr" translate="no"&gt;FieldValue.arrayRemove()&lt;/code&gt; would only
 delete the first occurrence of an element in an array in latency-compensated
 snapshots.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v7-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v7-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed failed assertion causing app to crash during test on device flow (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7299"&gt;#7299&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v7-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed bug that was incorrectly flagging ABT experiment payloads as invalid (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7184"&gt;#7184&lt;/a&gt;).&lt;/li&gt;
@@ -3170,7 +3170,7 @@ regardless of how many FieldValue transformations are attached.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where using &lt;code dir="ltr" translate="no"&gt;FieldValue.arrayRemove()&lt;/code&gt; would only
 delete the first occurrence of an element in an array in a latency
 compensated snapshots.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v7-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v7-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed accessibility experience for in-app messages (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7445"&gt;#7445&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed conversion tracking for in-app messages with a conversion event but not a button / action URL (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7306"&gt;#7306&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v7-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -3185,7 +3185,7 @@ compensated snapshots.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed missing doc comment in &lt;code dir="ltr" translate="no"&gt;FirebaseVersion()&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7506"&gt;#7506&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Minimum required Xcode version for Zip and Carthage distributions changed to 12.2 (was 12.0).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; The zip distribution now includes Catalyst arm64 simulator slices (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7007"&gt;#7007&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v7-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v7-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added community support for watchOS. A/B Testing can now build on watchOS, but some functions might not work yet (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7481"&gt;#7481&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Crashlytics" id="crashlytics_v7-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Crashlytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added a new API to allow for bulk logging of custom keys and values (#7302).&lt;/li&gt;
@@ -3203,7 +3203,7 @@ resolved (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7455"&gt;#74
 decoding a &lt;code dir="ltr" translate="no"&gt;DocumentSnapshot&lt;/code&gt;.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v7-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed missing "http://" prefix when using Functions with the emulator (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7537"&gt;#7537&lt;/a&gt;, &lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7538"&gt;#7538&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v7-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v7-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed accessibility experience for in-app messages (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7445"&gt;#7445&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed conversion tracking for in-app messages with a conversion event but not a button / action URL (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7306"&gt;#7306&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v7-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -3247,7 +3247,7 @@ these new APIs and suggestions about other potential Swift extensions to the
 &lt;code dir="ltr" translate="no"&gt;FIRFirestore.getQueryNamed&lt;/code&gt;. Bundles contain pre-packaged data produced
 with the Server SDKs and can be used to populate Firestore's cache
 without reading documents from the backend.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v7-9-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v7-9-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for building custom in-app messages with SwiftUI (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7496"&gt;#7496&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v7-9-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Enabled community supported watchOS build in Swift Package Manager (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7696"&gt;#7696&lt;/a&gt;).&lt;/li&gt;
@@ -3265,7 +3265,7 @@ without reading documents from the backend.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added Firebase/AnalyticsWithoutAdIdSupport subspec for developers of apps that aren’t using AdSupport or subject to AppTrackingTransparency.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v7-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed internal Messaging dependencies on InstanceID (though both libraries can still co-exist in one app). The InstanceID dependency will be removed in the next major version of Firebase (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7814"&gt;#7814&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v7-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v7-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed SPM resource inclusion for in-app messages (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7715"&gt;#7715&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Version 8.0.0 - May 11, 2021</title><link>https://firebase.google.com/support/release-notes/ios#version_800_-_may_11_2021</link><description>&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking change:&lt;/strong&gt; The deprecated Firebase InstanceID has been removed. Use Firebase Installations to manage
@@ -3331,7 +3331,7 @@ for usage instructions.&lt;/p&gt;</description></item><item><title>Version 8.1.0
 &lt;/ul&gt;&lt;h3 data-text="Realtime Database" id="database_v8-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Realtime Database&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Initial public beta release for Codable support in the new
 FirebaseDatabaseSwift-Beta product for Swift Package Manager.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v8-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v8-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed bug where image-only messages had the wrong message type in message callbacks (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8081"&gt;#8081&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v8-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where notification open was not logged to Analytics correctly when the app is in a terminated state. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7707"&gt;#7707&lt;/a&gt;, &lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8128"&gt;#8128&lt;/a&gt;).&lt;/li&gt;
@@ -3342,7 +3342,7 @@ FirebaseDatabaseSwift-Beta product for Swift Package Manager.&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Version 8.2.0 - June 23, 2021</title><link>https://firebase.google.com/support/release-notes/ios#version_820_-_june_23_2021</link><description>&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Stop flooding Swift Package Manager projects with Firebase test schemes (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8167"&gt;#8167&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Removed "Invalid Exclude" warnings for Swift Package Manager using Xcode 13 beta 1.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v8-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v8-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an analyzer issue introduced in Xcode 12.5 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8209"&gt;#8209&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="App Check" id="appcheck_v8-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;App Check&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Apple's App Attest attestation provider support (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8133"&gt;#8133&lt;/a&gt;).&lt;/li&gt;
@@ -3361,7 +3361,7 @@ FirebaseDatabaseSwift-Beta product for Swift Package Manager.&lt;/li&gt;
 path will now result in a more readable error (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8218"&gt;#8218&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v8-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where factory class methods returned a new instance on every invocation, causing emulator settings to not persist between invocations (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/7783"&gt;#7783&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v8-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v8-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed missing constraints warnings in default UI storyboard (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8205"&gt;#8205&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v8-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where local scheduled notifications were not set correctly due to sound type (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8172"&gt;#8172&lt;/a&gt;).&lt;/li&gt;
@@ -3393,7 +3393,7 @@ path will now result in a more readable error (&lt;a href="//github.com/firebase
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v8-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed handling of Unicode characters in log and assertion messages
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8372"&gt;#8372&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v8-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v8-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed build issues introduced in Xcode 13 beta 3 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8401"&gt;#8401&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Installations" id="installations_v8-4-0" tabindex="-1"&gt;Installations&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Bump Promises dependency (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8365"&gt;#8365&lt;/a&gt;).&lt;/li&gt;
@@ -3409,7 +3409,7 @@ DeviceCheck providers availability changed to match underlying platform API avai
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed build failures for extension targets (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/6548"&gt;#6548&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v8-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal refactor to improve serialization performance.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v8-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v8-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for unit testing with in-app message data objects (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8351"&gt;#8351&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for prototyping custom in-app message views in SwiftUI (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8351"&gt;#8351&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Storage" id="storage_v8-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Storage&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -3426,7 +3426,7 @@ Feedback appreciated about Firebase and &lt;code dir="ltr" translate="no"&gt;asy
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Annotated platform-level availability using &lt;code dir="ltr" translate="no"&gt;API_UNAVAILABLE&lt;/code&gt; instead of conditionally compiling certain methods with &lt;code dir="ltr" translate="no"&gt;#if&lt;/code&gt; directives (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8451"&gt;#8451&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Dynamic Links" id="dynamiclinks_v8-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Refactored and added helper class (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8432"&gt;#8432&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v8-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v8-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Replaced conditionally-compiled APIs with &lt;code dir="ltr" translate="no"&gt;API_UNAVAILABLE&lt;/code&gt; annotations on unsupported platforms (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8480"&gt;#8480&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v8-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed iOS version check from &lt;code dir="ltr" translate="no"&gt;FIRMessagingExtensionHelper.h&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8492"&gt;#8492&lt;/a&gt;).&lt;/li&gt;
@@ -3541,7 +3541,7 @@ app is backgrounded during query execution.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v8-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Initial public beta release with Codable support. See example usage in
 https://github.com/firebase/firebase-ios-sdk/blob/master/FirebaseFunctionsSwift/Tests/IntegrationTests.swift. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8854"&gt;#8854&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v8-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v8-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where an in-app message was shown every new session (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8907"&gt;#8907&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where duplicate messages could occur when two campaigns were triggered by different events (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/9070"&gt;#9070&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v8-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -3560,7 +3560,7 @@ help with future debugging (&lt;a href="//github.com/firebase/firebase-ios-sdk/i
 &lt;/ul&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added async wrapper for &lt;code dir="ltr" translate="no"&gt;CollectionReference.addDocument()&lt;/code&gt; and
 &lt;code dir="ltr" translate="no"&gt;Firestore.loadBundle()&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v8-12-1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v8-12-1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Includes a client-side fix for an issue where test messages incorrectly do not include &lt;code dir="ltr" translate="no"&gt;appData&lt;/code&gt;. The issue will be fully resolved once the backend is also updated (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/9126"&gt;#9126&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v8-12-1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Improved reporting for SQLite errors when failing to open a local database (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8699"&gt;#8699&lt;/a&gt;).&lt;/li&gt;
@@ -3722,7 +3722,7 @@ will retry commits before failing (&lt;a href="//github.com/firebase/firebase-io
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v9-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed regressions in error code processing introduced in 9.0.0 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/9855"&gt;#9855&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Importing FirebaseFunctions no longer exposes internal FirebaseCore APIs (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/9884"&gt;#9884&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v9-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v9-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Replaced unarchiveObjectWithFile with unarchivedObjectOfClass to conform to secure coding practices, and implemented NSSecureCoding (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/9816"&gt;#9816&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Storage" id="storage_v9-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Storage&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Importing FirebaseStorage no longer exposes internal FirebaseCore APIs (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/9884"&gt;#9884&lt;/a&gt;).&lt;/li&gt;
@@ -3904,7 +3904,7 @@ into &lt;code dir="ltr" translate="no"&gt;Codable&lt;/code&gt;s - similar to the
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v10-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Removed unnecessary and unused &lt;code dir="ltr" translate="no"&gt;encoder&lt;/code&gt; and &lt;code dir="ltr" translate="no"&gt;decoder&lt;/code&gt; parameters from
 &lt;code dir="ltr" translate="no"&gt;public func call(_ data: Request) async throws -&amp;gt; Response&lt;/code&gt; API (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/9891"&gt;#9891&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; Removed &lt;code dir="ltr" translate="no"&gt;foo&lt;/code&gt; constant from Swift &lt;code dir="ltr" translate="no"&gt;InAppMessagingPreviewHelpers&lt;/code&gt; API (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/10222"&gt;#10222&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Changed internal &lt;code dir="ltr" translate="no"&gt;dataChanged&lt;/code&gt; symbol that triggered App Store warnings (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/10276"&gt;#10276&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v10-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -4087,13 +4087,13 @@ a discardable result (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed potential memory leak of Functions instances (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11248"&gt;#11248&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Callable functions can now opt in to using limited-use App Check
 tokens (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11270"&gt;#11270&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash on in-app message presentation when a CarPlay scene is active (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/9376"&gt;#9376&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Storage" id="storage_v10-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Storage&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed potential memory leak of Storage instances (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11248"&gt;#11248&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Version 10.11.0 - June 13, 2023</title><link>https://firebase.google.com/support/release-notes/ios#version_10110_-_june_13_2023</link><description>&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Improved error reporting for misnamed configuration plist files (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11317"&gt;#11317&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v10-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v10-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix crash caused by mutating array during iteration (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11378"&gt;#11378&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Analytics" id="analytics_v10-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed missing screen parameters on session_start events triggered at app launch.&lt;/li&gt;
@@ -4104,7 +4104,7 @@ tokens (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11270"&gt;#112
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Exposed MultiDb API for public preview (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/10465"&gt;#10465&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a compilation warning related to integer casting (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11332"&gt;#11332&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Firestore now allows initializing &lt;code dir="ltr" translate="no"&gt;LocalCacheSettings&lt;/code&gt; with unlimited size (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11405"&gt;#11405&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; In-App Messaging now correctly removes scoped tokens set by old SDK versions from keychain.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Performance Monitoring" id="performance_v10-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Performance Monitoring&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a bug to disable data collection if the data collection was disabled before Firebase application was configured.&lt;/li&gt;
@@ -4156,16 +4156,16 @@ open Xcode like normal, without the environment variable (&lt;a href="//github.c
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed heap buffer overflow error (&lt;a href="https://github.com/firebase/firebase-ios-sdk/issues/11421"&gt;#11421&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Authentication" id="auth_v10-13-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Authentication&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a compilation error regression introduced in 10.12.0 building iOS App Extensions (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11537"&gt;#11537&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-13-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-13-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed the Firebase tvOS podspec dependency for In App Messaging not working (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11569"&gt;#11569&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 10.14.0 - August 22, 2023</title><link>https://firebase.google.com/support/release-notes/ios#version_10140_-_august_22_2023</link><description>&lt;p&gt;For developers building for visionOS, Xcode 15 beta 6 or later is required.&lt;/p&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v10-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 10.14.0 - August 22, 2023</title><link>https://firebase.google.com/support/release-notes/ios#version_10140_-_august_22_2023</link><description>&lt;p&gt;For developers building for visionOS, Xcode 15 beta 6 or later is required.&lt;/p&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v10-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix crash caused by mutating array during iteration (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11669"&gt;#11669&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Authentication" id="auth_v10-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Authentication&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added reCAPTCHA verification support in email authentication flows (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11231"&gt;#11231&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Version 10.15.0 - September 12, 2023</title><link>https://firebase.google.com/support/release-notes/ios#version_10150_-_september_12_2023</link><description>&lt;h3 data-text="Cloud Firestore" id="firestore_v10-15-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Add the option to allow the SDK to create cache indexes automatically to
 improve query execution locally (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11596"&gt;#11596&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 10.16.0 - October 3, 2023</title><link>https://firebase.google.com/support/release-notes/ios#version_10160_-_october_3_2023</link><description>&lt;h3 data-text="A/B Testing" id="abtesting_v10-16-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 10.16.0 - October 3, 2023</title><link>https://firebase.google.com/support/release-notes/ios#version_10160_-_october_3_2023</link><description>&lt;h3 data-text="A/⁠B Testing" id="abtesting_v10-16-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix crash caused by empty experiment payload (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11873"&gt;#11873&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Analytics" id="analytics_v10-16-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed crash in &lt;code dir="ltr" translate="no"&gt;FIRAnalyticsConnector&lt;/code&gt; (&lt;a href="https://github.com/firebase/firebase-ios-sdk/issues/11761"&gt;#11761&lt;/a&gt;).&lt;/li&gt;
@@ -4226,7 +4226,7 @@ be accessed through the &lt;code dir="ltr" translate="no"&gt;FirebaseFirestore&l
 &lt;code dir="ltr" translate="no"&gt;FirebaseFirestoreSwift&lt;/code&gt; has been deprecated, and will be removed in a
 future release. See &lt;a href="/docs/ios/swift-migration"&gt;the migration guide&lt;/a&gt; for
 migration instructions.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-17-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-17-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; The &lt;code dir="ltr" translate="no"&gt;FirebaseInAppMessaging&lt;/code&gt; module now contains Firebase
 In-App Messaging's Swift-only APIs that were previously only available via the
 &lt;code dir="ltr" translate="no"&gt;FirebaseInAppMessagingSwift&lt;/code&gt; extension SDK. See the
@@ -4331,7 +4331,7 @@ address or hashed phone numbers with
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed FirebaseSessions crash on startup that occurs in release mode in Xcode 15.3 and other build configurations (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/11403"&gt;#11403&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v10-22-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed flaky offline behavior when using &lt;code dir="ltr" translate="no"&gt;arrayRemove&lt;/code&gt; on &lt;code dir="ltr" translate="no"&gt;Map&lt;/code&gt; objects (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12378"&gt;#12378&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-22-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-22-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an &lt;code dir="ltr" translate="no"&gt;objc_retain&lt;/code&gt; crash (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12393"&gt;#12393&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Version 10.22.1 - March 7, 2024</title><link>https://firebase.google.com/support/release-notes/ios#version_10221_-_march_7_2024</link><description>&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Swift Package Manager and CocoaPods only: Fixed app validation issues on Xcode 15.3
@@ -4402,7 +4402,7 @@ dependency to eliminate required reason impact.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Passing a non-nil value to the &lt;code dir="ltr" translate="no"&gt;@DocumentID&lt;/code&gt; property wrapper's
 setter no longer logs a warning since it discouraged valid patterns,
 e.g., updating the document ID after the document is created in Firestore (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12756"&gt;#12756&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-25-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-25-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed usages of user defaults API to eliminate required reason
 impact.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; When installing In App Messaging via the zip distribution, its UI
@@ -4414,9 +4414,9 @@ distribution's README.md for more instructions.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v10-25-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed bug preventing Remote Config from working with a custom sqlite3
 dependency (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/10884"&gt;#10884&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 10.26.0 - May 13, 2024</title><link>https://firebase.google.com/support/release-notes/ios#version_10260_-_may_13_2024</link><description>&lt;p&gt;This release is available via Swift Package Manager only.&lt;/p&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-26-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 10.26.0 - May 13, 2024</title><link>https://firebase.google.com/support/release-notes/ios#version_10260_-_may_13_2024</link><description>&lt;p&gt;This release is available via Swift Package Manager only.&lt;/p&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-26-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed crash at app start that affected SwiftPM users (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12882"&gt;#12882&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v10-26-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v10-26-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Initial release of the Vertex AI in Firebase SDK (public preview).
 Learn how to
 &lt;a href="https://firebase.google.com/docs/ai-logic/get-started"&gt;get started&lt;/a&gt;
@@ -4436,13 +4436,13 @@ available (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12883"&gt;#
 &lt;li&gt;&lt;span class="release-deprecated"&gt;&lt;/span&gt; &lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt; is deprecated. For information about timelines and
 alternatives, see the
 &lt;a href="/support/dynamic-links-faq"&gt;&lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt; deprecation FAQ&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v10-27-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v10-27-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed crash at app start that affected CocoaPods users using static
 frameworks (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12882"&gt;#12882&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Messaging" id="messaging_v10-27-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed bug preventing Messaging from working with a custom sqlite3
 dependency (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12900"&gt;#12900&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v10-27-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v10-27-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed uses of the &lt;code dir="ltr" translate="no"&gt;gemini-1.5-pro-preview-0409&lt;/code&gt; model in docs and
 samples. Developers should now use &lt;code dir="ltr" translate="no"&gt;gemini-1.5-pro-preview-0514&lt;/code&gt; or
 &lt;code dir="ltr" translate="no"&gt;gemini-1.5-flash-preview-0514&lt;/code&gt;; see
@@ -4457,7 +4457,7 @@ not enabled or response payloads when requests fail (&lt;a href="//github.com/fi
 &lt;/ul&gt;&lt;h3 data-text="Performance Monitoring" id="performance_v10-28-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Performance Monitoring&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;Fix Crash from InstrumentUploadTaskWithStreamedRequest (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12983"&gt;#12983&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Replace SystemConfiguration with a more recent network monitoring API by Apple (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13079"&gt;#13079&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v10-28-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v10-28-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Removed uses of the &lt;code dir="ltr" translate="no"&gt;gemini-1.5-flash-preview-0514&lt;/code&gt; model in docs
 and samples. Developers should now use the auto-updated versions,
 &lt;code dir="ltr" translate="no"&gt;gemini-1.5-pro&lt;/code&gt; or &lt;code dir="ltr" translate="no"&gt;gemini-1.5-flash&lt;/code&gt;, or a specific stable version; see
@@ -4470,7 +4470,7 @@ for more details (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/1309
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Renamed "initWithFileName" internal method that was causing submission issues for some
 users (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13134"&gt;#13134&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed the APS Environment key on visionOS (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13173"&gt;#13173&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v10-29-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v10-29-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added community support for watchOS (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13215"&gt;#13215&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Version 11.0.0 - July 30, 2024</title><link>https://firebase.google.com/support/release-notes/ios#version_1100_-_july_30_2024</link><description>&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking change&lt;/strong&gt;: Firebase's minimum supported versions have
@@ -4516,7 +4516,7 @@ opt-in (via &lt;code dir="ltr" translate="no"&gt;MemoryCacheSettings(garbageColl
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Move &lt;code dir="ltr" translate="no"&gt;Timestamp&lt;/code&gt; class into &lt;code dir="ltr" translate="no"&gt;FirebaseCore&lt;/code&gt;. &lt;code dir="ltr" translate="no"&gt;FirebaseFirestore.Timestamp&lt;/code&gt;
 was changed to &lt;code dir="ltr" translate="no"&gt;FirebaseCore.Timestamp&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13221"&gt;#13221&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Update gRPC dependency to 1.65.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v11-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v11-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking change&lt;/strong&gt;: The deprecated &lt;code dir="ltr" translate="no"&gt;FirebaseInAppMessagingSwift&lt;/code&gt;
 module has been removed. See our &lt;a href="https://firebase.google.com/docs/ios/swift-migration"&gt;migration guide&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking Change&lt;/strong&gt;: The following Swift API have been renamed:
@@ -4576,7 +4576,7 @@ introduced in 10.27.0 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v11-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Marked all public classes with only readonly properties as &lt;code dir="ltr" translate="no"&gt;Sendable&lt;/code&gt; to address
 Swift Concurrency Check warning (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12666"&gt;#12666&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-2-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Resolved a decoding error for citations without a &lt;code dir="ltr" translate="no"&gt;uri&lt;/code&gt; and added
 support for decoding &lt;code dir="ltr" translate="no"&gt;title&lt;/code&gt; fields, which were previously ignored (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13518"&gt;#13518&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking Change&lt;/strong&gt;: The methods for starting streaming requests
@@ -4603,7 +4603,7 @@ types in the SDK's networking layer, and moving synchronous work off of
 the shared Swift concurrency queue (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13650"&gt;#13650&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Restore Firebase 10 behavior by forwarding errors from interrupted
 reCAPTCHA or OIDC login flows (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13645"&gt;#13645&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Initial public preview release of the SDK. For more information see the &lt;a href="//firebase.google.com/products/data-connect"&gt;Firebase Data Connect&lt;/a&gt; documentation.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v11-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Improve efficiency of memory persistence when processing a large number of writes (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13572"&gt;#13572&lt;/a&gt;).&lt;/li&gt;
@@ -4623,7 +4623,7 @@ during multi factor enrollment (&lt;a href="//github.com/firebase/firebase-ios-s
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Prepared Firestore cache to support session token (&lt;a href="//github.com/firebase/firebase-ios-sdk/pull/13684"&gt;#13648&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Performance Monitoring" id="performance_v11-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Performance Monitoring&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash related to thread sanitization on FPRNetworkTrace class (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13581"&gt;#13581&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-4-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Vertex AI in Firebase is now Generally Available (GA) and can be
 used in production apps (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13725"&gt;#13725&lt;/a&gt;).
 &lt;br/&gt;&lt;br/&gt;
@@ -4738,7 +4738,7 @@ that this fix will not be in the 11.5.0 zip and Carthage distributions, but
 will be included from 11.6.0 onwards (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14067"&gt;#14067&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Crashlytics" id="crashlytics_v11-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Crashlytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Updated &lt;code dir="ltr" translate="no"&gt;upload-symbols&lt;/code&gt; to version 3.19, removed all methods requiring CFRelease and switched to modern classes (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13420"&gt;#13420&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Support for Swift 6 strict concurrency.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Logging within SDKs.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; SDK will throw errors if partial GraphQL errors are detected during operation execution.&lt;/li&gt;
@@ -4752,7 +4752,7 @@ related crash (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13898"&
 with &lt;code dir="ltr" translate="no"&gt;UIWindow.isKeyWindow&lt;/code&gt;; this API is also available on visionOS. Note that
 this fix will not be in the 11.5.0 zip and Carthage distributions, but will be
 included from 11.6.0 onwards (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14048"&gt;#14048&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-5-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where &lt;code dir="ltr" translate="no"&gt;VertexAI.vertexAI(app: app1)&lt;/code&gt; and
 &lt;code dir="ltr" translate="no"&gt;VertexAI.vertexAI(app: app2)&lt;/code&gt; would return the same instance if their
 &lt;code dir="ltr" translate="no"&gt;location&lt;/code&gt; was the same, including the default &lt;code dir="ltr" translate="no"&gt;us-central1&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14007"&gt;#14007&lt;/a&gt;).&lt;/li&gt;
@@ -4773,7 +4773,7 @@ from being decoded as &lt;code dir="ltr" translate="no"&gt;nil&lt;/code&gt; when
 that this fix was only needed for cases where Firebase 11 was reading data
 written by Firebase 10. Note that this fix will not be in the 11.6.0 zip and
 Carthage distributions, but will be included from 11.6.0 onwards (&lt;a href="/support/release-notes/(/github.com/firebase/firebase-ios-sdk/issues/14011)"&gt;#14011&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; FriendlyFlix - a comprehensive SwiftUI sample app.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Switched to using AppCheckInterop APIs to remove hard dependency on FirebaseAppCheck library.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v11-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -4781,7 +4781,7 @@ Carthage distributions, but will be included from 11.6.0 onwards (&lt;a href="/s
 &lt;code dir="ltr" translate="no"&gt;Sendable&lt;/code&gt; if &lt;code dir="ltr" translate="no"&gt;T&lt;/code&gt; is &lt;code dir="ltr" translate="no"&gt;Sendable&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14042"&gt;#14042&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Performance Monitoring" id="performance_v11-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Performance Monitoring&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix a crash related to registering for notifications when the app is between foreground or background states (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/13174"&gt;#13174&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-6-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; The token counts from &lt;code dir="ltr" translate="no"&gt;GenerativeModel.countTokens(...)&lt;/code&gt; now include
 tokens from the schema for JSON output and function calling; reported token
 counts will now be higher if using these features.&lt;/li&gt;
@@ -4858,7 +4858,7 @@ for more details.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v11-9-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Mark internal &lt;code dir="ltr" translate="no"&gt;fetchSession&lt;/code&gt; property as &lt;code dir="ltr" translate="no"&gt;atomic&lt;/code&gt; to prevent a concurrency
 related crash (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14449"&gt;#14449&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-9-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-9-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;p&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;strong&gt;Public Preview&lt;/strong&gt;: Added support for
 &lt;a href="/docs/ai-logic/generate-images-imagen"&gt;generating images using the Imagen 3 models&lt;/a&gt;.&lt;/p&gt;
 &lt;aside class="note"&gt;&lt;strong&gt;Note:&lt;/strong&gt;&lt;span&gt; This feature is in Public Preview, which means that it is not
@@ -4869,13 +4869,13 @@ backwards-incompatible ways.&lt;/span&gt;&lt;/aside&gt;&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Version 11.10.0 - March 17, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_11100_-_march_17_2025</link><description>&lt;h3 data-text="Analytics" id="analytics_v11-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal changes to improve new customer acquisition measurement.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal code cleanup and optimizations.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Dependency on Firebase iOS SDK changed to 'minimum version required' instead of an 'exact version'. This lets apps use the latest version of the Firebase iOS SDK.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v11-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Streaming callable functions are now supported.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v11-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix intermittent &lt;code dir="ltr" translate="no"&gt;RCNConfigRealtime&lt;/code&gt; crash due to incorrect parsing of fragmented JSON (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14518"&gt;#14518&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-10-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; The Vertex AI SDK no longer requires &lt;code dir="ltr" translate="no"&gt;@preconcurrency&lt;/code&gt; when imported in Swift 6.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; The Vertex AI Sample App now includes an image generation example.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; The Vertex AI Sample App is now part of the
@@ -4888,7 +4888,7 @@ are required. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14558"&
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal code cleanup and optimizations.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v11-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash in the customized priority queue compare function used in the cache index manager (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14496"&gt;#14496&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-11-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; VertexAI now emits a warning when attempting to use an incompatible model with
 &lt;code dir="ltr" translate="no"&gt;GenerativeModel&lt;/code&gt; or &lt;code dir="ltr" translate="no"&gt;ImagenModel&lt;/code&gt; (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14610"&gt;#14610&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Version 11.12.0 - April 21, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_11120_-_april_21_2025</link><description>&lt;ul&gt;
@@ -4903,7 +4903,7 @@ for more info.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix the parameters for requestType in ActionCodeOperation (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14665"&gt;#14665&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Analytics" id="analytics_v11-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal code cleanup and optimizations.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v11-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;AnyValue&lt;/code&gt; type fixes to support decoding values fetched using PostgreSQL &lt;code dir="ltr" translate="no"&gt;jsonb_build_object&lt;/code&gt;. &lt;code dir="ltr" translate="no"&gt;AnyValue&lt;/code&gt; now internally stores data as a JSON value / dictionary instead of &lt;code dir="ltr" translate="no"&gt;Swift.Data&lt;/code&gt;.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Firebase Data Connect has exited beta and is now generally available for use.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking Change:&lt;/strong&gt; Refactored the base &lt;code dir="ltr" translate="no"&gt;DataConnectError&lt;/code&gt; error type to be a protocol instead of an enum and introduced concrete error types &lt;code dir="ltr" translate="no"&gt;DataConnectInitError&lt;/code&gt;, &lt;code dir="ltr" translate="no"&gt;DataConnectCodecError&lt;/code&gt;, &lt;code dir="ltr" translate="no"&gt;DataConnectOperationError&lt;/code&gt;. Note that if you have code using a &lt;code dir="ltr" translate="no"&gt;switch&lt;/code&gt; on the previous error enum, you will need to update that code. See the &lt;a class="external" href="//github.com/firebase/data-connect-ios-sdk/pull/42"&gt;PR&lt;/a&gt; for a usage example and &lt;code dir="ltr" translate="no"&gt;DataConnectError.swift&lt;/code&gt; for implementation details.&lt;/li&gt;
@@ -4913,7 +4913,7 @@ for more info.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Functions" id="functions_v11-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix regression from 11.6.0 where &lt;code dir="ltr" translate="no"&gt;HTTPSCallable&lt;/code&gt; did not invoke
 completion block on main thread (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14653"&gt;#14653&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-12-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;strong&gt;Public Preview&lt;/strong&gt;: Added support for specifying response modalities
 in &lt;code dir="ltr" translate="no"&gt;GenerationConfig&lt;/code&gt;. This includes &lt;strong&gt;public experimental&lt;/strong&gt; support for image
 generation using Gemini 2.0 Flash (&lt;code dir="ltr" translate="no"&gt;gemini-2.0-flash-exp&lt;/code&gt;) (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14658"&gt;#14658&lt;/a&gt;).
@@ -4926,14 +4926,14 @@ size limits), &lt;code dir="ltr" translate="no"&gt;title&lt;/code&gt; (schema na
 &lt;code dir="ltr" translate="no"&gt;anyOf&lt;/code&gt; (select from sub-schemas), and &lt;code dir="ltr" translate="no"&gt;propertyOrdering&lt;/code&gt; (JSON key order) (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14647"&gt;#14647&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where network requests would fail in the iOS 18.4
 simulator due to a &lt;code dir="ltr" translate="no"&gt;URLSession&lt;/code&gt; bug introduced in Xcode 16.3 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14677"&gt;#14677&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 11.13.0 - May 20, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_11130_-_may_20_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v11-13-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Initial release of the &lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt; SDK (&lt;code dir="ltr" translate="no"&gt;FirebaseAI&lt;/code&gt;). This
+&lt;/ul&gt;</description></item><item><title>Version 11.13.0 - May 20, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_11130_-_may_20_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v11-13-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Initial release of the &lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt; SDK (&lt;code dir="ltr" translate="no"&gt;FirebaseAI&lt;/code&gt;). This
 SDK &lt;em&gt;replaces&lt;/em&gt; the previous Vertex AI in Firebase SDK (&lt;code dir="ltr" translate="no"&gt;FirebaseVertexAI&lt;/code&gt;) to
 accommodate the evolving set of supported features and services.
 &lt;ul&gt;
-&lt;li&gt;The new &lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt; SDK provides &lt;strong&gt;public preview&lt;/strong&gt; support for the
+&lt;li&gt;The new &lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt; SDK provides &lt;strong&gt;public preview&lt;/strong&gt; support for the
 Gemini Developer API, including its free tier offering.&lt;/li&gt;
-&lt;li&gt;Using the &lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt; SDK with the Vertex AI Gemini API is still
+&lt;li&gt;Using the &lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt; SDK with the Vertex AI Gemini API is still
 generally available (GA).
 &lt;br/&gt;&lt;br/&gt;
 To start using the new SDK, import the &lt;code dir="ltr" translate="no"&gt;FirebaseAI&lt;/code&gt; module and use the
@@ -4956,7 +4956,7 @@ simulator due to a URLSession bug introduced in Xcode 16.3 (&lt;a href="//github
 &lt;/ul&gt;&lt;h3 data-text="Cloud Storage" id="storage_v11-13-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Storage&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;putFile&lt;/code&gt; now works in App Clips. Similarly to app extensions, background session
 configurations are not used in App Clips (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14794"&gt;#14794&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-13-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Vertex AI in Firebase" id="vertexai_v11-13-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Vertex AI in Firebase&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;strong&gt;Renamed:&lt;/strong&gt; Vertex AI in Firebase (&lt;code dir="ltr" translate="no"&gt;FirebaseVertexAI&lt;/code&gt;) has been
 renamed and replaced by the new Firebase AI SDK (&lt;code dir="ltr" translate="no"&gt;FirebaseAI&lt;/code&gt;). Please migrate
 to the new &lt;code dir="ltr" translate="no"&gt;FirebaseAI&lt;/code&gt; module. See the Firebase AI release notes for
@@ -4985,7 +4985,7 @@ crashes from concurrent access (&lt;a href="//github.com/firebase/firebase-ios-s
 property will be removed in a future release. This is related to the
 overall Firebase Dynamic Links deprecation. For more details, see
 the &lt;a href="https://firebase.google.com/support/dynamic-links-faq"&gt;Dynamic Links deprecation FAQ&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v11-15-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v11-15-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed &lt;code dir="ltr" translate="no"&gt;Sendable&lt;/code&gt; warnings introduced in the Xcode 26 beta.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14947"&gt;#14947&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for setting &lt;code dir="ltr" translate="no"&gt;title&lt;/code&gt; in string, number and array
@@ -5057,7 +5057,7 @@ use the top-level &lt;code dir="ltr" translate="no"&gt;FirebaseAI&lt;/code&gt; c
 Swift 6.0 toolchain (Xcode 16.2+).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Update GTMSessionFetcher dependency specifications to enable
 support for the compatible GTMSessionFetcher 5.x versions.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-0-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for Grounding with Google Search (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15014"&gt;#15014&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking Change&lt;/strong&gt;: Removed &lt;code dir="ltr" translate="no"&gt;CountTokensResponse.totalBillableCharacters&lt;/code&gt; which was
 deprecated in 11.15.0. Use &lt;code dir="ltr" translate="no"&gt;totalTokens&lt;/code&gt; instead (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15056"&gt;#15056&lt;/a&gt;).&lt;/li&gt;
@@ -5083,7 +5083,7 @@ off of the main actor or main thread.&lt;/li&gt;
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14962"&gt;#14962&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Crashlytics" id="crashlytics_v12-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Crashlytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Resolved compiler warnings related to constant definitions (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15059"&gt;#15059&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;DataConnectOperationError&lt;/code&gt; now includes underlying server error messages in the debug description instead of a generic decoding error &lt;a href="/support/release-notes/%5B#14945%5D(//github.com/firebase/firebase-ios-sdk/issues/14945)"&gt;#14945&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Dynamic Links" id="dynamiclinks_v12-0-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Dynamic Links&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking change&lt;/strong&gt;: FirebaseDynamicLinks has been removed. See
@@ -5106,14 +5106,14 @@ designed to fetch the latest template even when the quota is exhausted.&lt;/li&g
 from working with the Google Authenticator app (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15128"&gt;#15128&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Crashlytics" id="crashlytics_v12-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Crashlytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Crashlytics no longer logs using raw print in an internal class (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15138"&gt;#15138&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Start Firebase Data Connect Schema and Query design tools from
 Xcode. See
 &lt;a class="external" href="//github.com/firebase/data-connect-ios-sdk?tab=readme-ov-file#installation"&gt;the instructions on GitHub&lt;/a&gt; 
 for more information.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v12-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed accidental removal of &lt;code dir="ltr" translate="no"&gt;pod "Firebase/Firestore"&lt;/code&gt; for tvOS in 12.0.0.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v12-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v12-1-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an Xcode 26 crash caused by a missing &lt;code dir="ltr" translate="no"&gt;NSUserActivityTypeBrowsingWeb&lt;/code&gt;
 symbol. Note that this fix isn't in the 12.1.0 zip and Carthage
 distributions, but will be included from 12.2.0 onwards (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15159"&gt;#15159&lt;/a&gt;).&lt;/li&gt;
@@ -5121,7 +5121,7 @@ distributions, but will be included from 12.2.0 onwards (&lt;a href="//github.co
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix Xcode 26 crash from missing &lt;code dir="ltr" translate="no"&gt;NSUserActivityTypeBrowsingWeb&lt;/code&gt;
 symbol. Note that this fix isn't in the 12.1.0 zip and Carthage
 distributions, but will be included from 12.2.0 onwards (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15159"&gt;#15159&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.2.0 - August 27, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1220_-_august_27_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-2-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.2.0 - August 27, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1220_-_august_27_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for returning thought summaries, which are synthesized
 versions of a model's internal reasoning process (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15096"&gt;#15096&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for limited-use tokens with Firebase App Check.
@@ -5139,12 +5139,12 @@ because more of your users will be on versions of your app that send limited-use
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a missing symbol error for FIRGetLoggerLevel (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/12899"&gt;#12899&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Authentication" id="auth_v12-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Authentication&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added TOTP support for macOS.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Starting FDC Tools from Xcode sets up a template Firebase Data Connect project in the Xcode project folder. See the README.md for an updated Getting Started section.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v12-2-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a race condition that could lead to a crash during network
 session recreation (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15087"&gt;#15087&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.3.0 - September 15, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1230_-_september_15_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-3-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.3.0 - September 15, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1230_-_september_15_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for the
 &lt;a href="/docs/ai-logic/code-execution"&gt;code execution tool&lt;/a&gt;.
 Enabling this tool lets the model generate and run Python code to help it
@@ -5164,7 +5164,7 @@ dynamically linked libraries. (&lt;a href="//github.com/firebase/firebase-ios-sd
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v12-3-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Add missing GoogleUtilities dependency to fix SwiftPM builds when
 building dynamically linked libraries. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15276"&gt;#15276&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.4.0 - October 7, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1240_-_october_7_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-4-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.4.0 - October 7, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1240_-_october_7_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for the URL context tool, which allows the model to access content
 from provided public web URLs to inform and enhance its responses. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15221"&gt;#15221&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Using Firebase AI Logic with the Gemini Developer API is now Generally Available (GA).&lt;/li&gt;
@@ -5188,7 +5188,7 @@ switch statements over this enum by adding a default case.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v12-4-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Implemented an internal workaround to fix
 &lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2025-0838"&gt;CVE-2025-0838&lt;/a&gt;. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15300"&gt;#15300&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.5.0 - October 28, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1250_-_october_28_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-5-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.5.0 - October 28, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1250_-_october_28_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Renamed the &lt;code dir="ltr" translate="no"&gt;FirebaseAI&lt;/code&gt; module to &lt;code dir="ltr" translate="no"&gt;FirebaseAILogic&lt;/code&gt;. This is a non-breaking change.
 &lt;code dir="ltr" translate="no"&gt;FirebaseAI&lt;/code&gt; references will continue to work until a future breaking change release. Going
 forward, imports should be changed to &lt;code dir="ltr" translate="no"&gt;import FirebaseAILogic&lt;/code&gt; and the &lt;code dir="ltr" translate="no"&gt;FirebaseAILogic&lt;/code&gt; Swift
@@ -5209,7 +5209,7 @@ method on &lt;a href="https://firebase.google.com/docs/reference/swift/firebasea
 &lt;/ul&gt;&lt;h3 data-text="Performance Monitoring" id="performance_v12-5-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Performance Monitoring&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Prevent race condition crash in FPRTraceBackgroundActivityTracker. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/14273"&gt;#14273&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fix app start trace outliers from network delays. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/10733"&gt;#10733&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.6.0 - November 13, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1260_-_november_13_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-6-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.6.0 - November 13, 2025</title><link>https://firebase.google.com/support/release-notes/ios#version_1260_-_november_13_2025</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for
 &lt;a href="/docs/ai-logic/server-prompt-templates/get-started"&gt;Server Prompt Templates&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Remote Config" id="remoteconfig_v12-6-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Remote Config&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -5222,7 +5222,7 @@ by synchronizing all read and write operations (&lt;a href="//github.com/firebas
 This resolves build failures when using static linking
 (&lt;code dir="ltr" translate="no"&gt;use_frameworks! :linkage =&amp;gt; :static&lt;/code&gt;) in projects using frameworks like
 React Native (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15506"&gt;#15506&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-7-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-7-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed support for API keys with Apple platform app
 &lt;a href="https://docs.cloud.google.com/docs/authentication/api-keys#adding-application-restrictions"&gt;Bundle ID restrictions&lt;/a&gt;
 by setting the &lt;code dir="ltr" translate="no"&gt;x-ios-bundle-identifier&lt;/code&gt; header (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15475"&gt;#15475&lt;/a&gt;).&lt;/li&gt;
@@ -5235,7 +5235,7 @@ by setting the &lt;code dir="ltr" translate="no"&gt;x-ios-bundle-identifier&lt;/
 &lt;/ul&gt;</description></item><item><title>Version 12.8.0 - January 13, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_1280_-_january_13_2026</link><description>&lt;h3 data-text="Analytics" id="analytics_v12-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Analytics&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue related to &lt;code dir="ltr" translate="no"&gt;__SwiftValue&lt;/code&gt; that was blocking iOS app submission (&lt;a href="https://github.com/firebase/firebase-ios-sdk/issues/15639"&gt;#15639&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Internal code cleanup and optimizations.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-8-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for configuring thinking levels with Gemini 3 series
 models and onwards. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15557"&gt;#15557&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v12-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -5249,7 +5249,7 @@ pass across actor boundaries in Swift 6 (&lt;a href="//github.com/firebase/fireb
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Remove unused legacy telemetry along with the large swift-protobuf dependency.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Performance Monitoring" id="performance_v12-8-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Performance Monitoring&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Use UIScreen.maximumFramesPerSecond for dynamic slow frame threshold. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/10220"&gt;#10220&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.9.0 - February 3, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_1290_-_february_3_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-9-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.9.0 - February 3, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_1290_-_february_3_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-9-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; The URL context tool APIs are now GA.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for implicit caching (context caching) metadata in &lt;code dir="ltr" translate="no"&gt;GenerateContentResponse&lt;/code&gt;.
 You can now access &lt;code dir="ltr" translate="no"&gt;cachedContentTokenCount&lt;/code&gt; and &lt;code dir="ltr" translate="no"&gt;cacheTokensDetails&lt;/code&gt; in &lt;code dir="ltr" translate="no"&gt;UsageMetadata&lt;/code&gt; to see
@@ -5273,7 +5273,7 @@ pass across actor boundaries in Swift 6 (&lt;a href="//github.com/firebase/fireb
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a deadlock in Firebase Sessions where the main thread could
 block waiting for a lock held by a background thread during settings
 updates. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15394"&gt;#15394&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for client-side caching and offline reads.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where &lt;code dir="ltr" translate="no"&gt;LocalDate&lt;/code&gt;'s &lt;code dir="ltr" translate="no"&gt;date&lt;/code&gt; value wasn't accessible.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v12-10-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -5289,7 +5289,7 @@ after a device restore is to publish a new version of your Remote Config templat
 in the Firebase console to force a full synchronization. This issue can occur if
 the app was opened with an older SDK version (&amp;lt; 12.6.0) before upgrading. An automatic
 fix for this scenario is currently under development. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15764"&gt;#15764&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.11.0 - March 16, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12110_-_march_16_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-11-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.11.0 - March 16, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12110_-_march_16_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-11-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;strong&gt;Public Preview&lt;/strong&gt;: Introduces &lt;code dir="ltr" translate="no"&gt;GenerativeModelSession&lt;/code&gt; providing
 APIs for generating structured data from Gemini via the same &lt;code dir="ltr" translate="no"&gt;@Generable&lt;/code&gt; and
 &lt;code dir="ltr" translate="no"&gt;@Guide&lt;/code&gt; macros that are used with Foundation Models.&lt;/li&gt;
@@ -5307,7 +5307,7 @@ features like &lt;a href="https://github.com/swiftlang/swift-evolution/blob/main
 to build more resilient APIs. Note that Xcode 26.2 continues to be
 supported on macOS 15. See Apple's &lt;a href="https://developer.apple.com/news/?id=ueeok6yw"&gt;Upcoming SDK minimum requirements&lt;/a&gt;
 for more info.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-12-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for automatic function calling in
 &lt;code dir="ltr" translate="no"&gt;GenerativeModelSession&lt;/code&gt;. You can create Gemini-compatible function
 declarations by providing types conforming to the &lt;code dir="ltr" translate="no"&gt;FoundationModels.Tool&lt;/code&gt;
@@ -5329,7 +5329,7 @@ alternative to &lt;code dir="ltr" translate="no"&gt;addStateDidChangeListener&lt
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a release-build crash in networking code when using
 Xcode 26.4 (Swift 6.3) that was caused by a Swift regression in &lt;code dir="ltr" translate="no"&gt;async let&lt;/code&gt;
 teardown. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/15974"&gt;#15974&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Update cache identifier format to match Dart.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Support for bidirectional streaming for subscriptions and operation execution.&lt;/li&gt;
 &lt;/ul&gt;&lt;h3 data-text="Cloud Firestore" id="firestore_v12-12-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
@@ -5362,7 +5362,7 @@ variable for the path to Xcode for CoreSymbolication (&lt;a href="//github.com/f
 &lt;/ul&gt;&lt;h3 data-text="Cloud Storage" id="storage_v12-12-1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Storage&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed &lt;code dir="ltr" translate="no"&gt;InstanceCache&lt;/code&gt; keying by bucket only, which caused named apps sharing a
 storage bucket with the default app to use the wrong auth context. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16039"&gt;#16039&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.13.0 - May 5, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12130_-_may_5_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-13-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.13.0 - May 5, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12130_-_may_5_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-13-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;strong&gt;Public Preview&lt;/strong&gt;: Added support for hybrid inference, enabling
 fallback between on-device (Foundation Models) and cloud (Gemini) models. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16111"&gt;#16111&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for session resumption in the Live API via the &lt;code dir="ltr" translate="no"&gt;resumeSession&lt;/code&gt; method on
@@ -5416,10 +5416,10 @@ published to CocoaPods after October 2026. Existing CocoaPods versions will
 remain available and installations will remain functional. See the
 &lt;a href="https://firebase.google.com/docs/ios/cocoapods-deprecation"&gt;migration guide&lt;/a&gt;
 for more information.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="A/B Testing" id="abtesting_v12-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="A/⁠B Testing" id="abtesting_v12-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a race condition that could lead to a crash in ABTesting when
 updating experiments. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16145"&gt;#16145&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-14-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-14-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue in &lt;code dir="ltr" translate="no"&gt;GenerativeModelSession&lt;/code&gt; where &lt;code dir="ltr" translate="no"&gt;String&lt;/code&gt; generation
 used the wrong overload for &lt;code dir="ltr" translate="no"&gt;respond(to:)&lt;/code&gt; and &lt;code dir="ltr" translate="no"&gt;streamResponse(to:)&lt;/code&gt;,
 resulting in occasional prompt refusals. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16165"&gt;#16165&lt;/a&gt;)&lt;/li&gt;
@@ -5438,7 +5438,7 @@ registering swizzling instrumentors. (&lt;a href="//github.com/firebase/firebase
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Firebase now requires Swift tools version 6.1 for the Swift Package.
 The package will no longer resolve in Xcode versions older than 16.3. Note that
 the minimum officially supported version for the SDK remains Xcode 26.2+.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-15-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v12-15-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; Made Firebase App Check a dependency of Firebase AI Logic to
 simplify App Check setup. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16185"&gt;#16185&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a namespace collision with the new
@@ -5483,7 +5483,7 @@ otherwise. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16190"&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added an &lt;code dir="ltr" translate="no"&gt;Info.plist&lt;/code&gt; array key
 &lt;code dir="ltr" translate="no"&gt;firebase_performance_swizzle_denylist&lt;/code&gt; listing class names to skip when
 registering swizzling instrumentors. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/8277"&gt;#8277&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.16.0 - July 8, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12160_-_july_8_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-16-0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.16.0 - July 8, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12160_-_july_8_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12-16-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a decoding failure in &lt;code dir="ltr" translate="no"&gt;GenerateContentResponse&lt;/code&gt; when the Vertex AI
 backend returns citation metadata with a missing &lt;code dir="ltr" translate="no"&gt;endIndex&lt;/code&gt;. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16328"&gt;#16328&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where &lt;code dir="ltr" translate="no"&gt;generateContentStream&lt;/code&gt; could stall indefinitely
@@ -5522,7 +5522,7 @@ could abort the process inside the malloc subsystem on devices using the XZM
 allocator. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16121"&gt;#16121&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash when Firebase Performance instruments NSProxy NSURLSession delegates
 that report a wrapped object's class. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16254"&gt;#16254&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.17.0 - July 28, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12170_-_july_28_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12_17_0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.17.0 - July 28, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12170_-_july_28_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12_17_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a stream leak in the Live API where the WebSocket connection
 would remain open indefinitely if the consumer canceled the stream.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16393"&gt;#16393&lt;/a&gt;)&lt;/li&gt;
@@ -5595,9 +5595,9 @@ for &lt;code dir="ltr" translate="no"&gt;NSPOSIXErrorDomain&lt;/code&gt; errors.
 concurrency compliance for &lt;code dir="ltr" translate="no"&gt;StorageTask&lt;/code&gt;. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16353"&gt;#16353&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a crash that could occur when parsing malformed &lt;code dir="ltr" translate="no"&gt;gs://&lt;/code&gt; URLs, and improved
 validation for HTTP download URLs provided to &lt;code dir="ltr" translate="no"&gt;Storage.reference(forURL:)&lt;/code&gt;. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16243"&gt;#16243&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-17-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-17-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Improved caching performance especially for large result sets.&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.18.0 - August 19, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12180_-_august_19_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12_18_0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.18.0 - August 19, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12180_-_august_19_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12_18_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-removed"&gt;&lt;/span&gt; Removed deprecated Imagen methods and types due to Imagen models
 being shut down in August 2026. As a replacement, you can &lt;a href="https://firebase.google.com/docs/ai-logic/imagen-models-migration"&gt;migrate your apps
 to use Gemini Image models (the "Nano Banana"
@@ -5675,14 +5675,14 @@ Swift 6 strict concurrency compliance for &lt;code dir="ltr" translate="no"&gt;S
 URLs, and improved validation for HTTP download URLs provided to
 &lt;code dir="ltr" translate="no"&gt;Storage.reference(forURL:)&lt;/code&gt;.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16243"&gt;#16243&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-18-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="SQL Connect" id="dataconnect_v12-18-0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;SQL Connect&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Add grpc request header for platform name and sdk version to
 enable metrics collection in cloud monitoring.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Add grpc request header for SQL Connect server affinity, to
 improve server resource usage efficiency and performance.&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where remote queries using &lt;code dir="ltr" translate="no"&gt;@refresh&lt;/code&gt; with long
 intervals (e.g., 5 minutes) would silently stop receiving updates.&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 12.19.0 - September 9, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12190_-_september_9_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12_19_0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 12.19.0 - September 9, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_12190_-_september_9_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v12_19_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;strong&gt;Public Preview&lt;/strong&gt;: Added &lt;code dir="ltr" translate="no"&gt;GeminiLanguageModel&lt;/code&gt;, allowing Gemini
 models to be used with Apple's Foundation Models framework. See the
 &lt;a href="https://firebase.google.com/docs/ai-logic/apple-foundation-models-framework/get-started"&gt;getting started guide&lt;/a&gt;
@@ -5745,7 +5745,7 @@ proceeding. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16536"&gt
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added a DEBUG-only &lt;code dir="ltr" translate="no"&gt;allowInsecureTokenAttachment&lt;/code&gt; property on
 &lt;code dir="ltr" translate="no"&gt;Functions&lt;/code&gt; to allow insecure token attachment over HTTP for physical device
 testing. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16536"&gt;#16536&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v12_19_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v12_19_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Replaced the deprecated &lt;code dir="ltr" translate="no"&gt;UIApplication.keyWindow&lt;/code&gt; lookup used to
 measure the status bar height when laying out a banner. The height is now
 read from the foreground window scene the banner is rendered in, which is
@@ -5844,7 +5844,7 @@ in Xcode, select your project &amp;gt; &lt;strong&gt;Package Dependencies&lt;/st
 &lt;strong&gt;Traits&lt;/strong&gt; column for Firebase, clear &lt;code dir="ltr" translate="no"&gt;default&lt;/code&gt; and select only the ones you
 want, if any (it shows &lt;code dir="ltr" translate="no"&gt;None&lt;/code&gt; if no traits are enabled).
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16684"&gt;#16684&lt;/a&gt;)&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v13_0_0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v13_0_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking change&lt;/strong&gt;: Renamed &lt;code dir="ltr" translate="no"&gt;Tool&lt;/code&gt; to &lt;code dir="ltr" translate="no"&gt;GenerativeModel.Tool&lt;/code&gt; to
 avoid naming conflicts with Apple's Foundation Models &lt;code dir="ltr" translate="no"&gt;Tool&lt;/code&gt; type. Calls
 passing array literals (for example, &lt;code dir="ltr" translate="no"&gt;tools: [.googleSearch()]&lt;/code&gt;) continue to
@@ -5924,7 +5924,7 @@ Cloud Firestore support requires the trait to be enabled (it's enabled by
 default). You can opt out of the trait to avoid downloading Firestore's
 underlying dependencies (such as gRPC and Abseil).
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16684"&gt;#16684&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v13_0_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v13_0_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;strong&gt;Breaking change&lt;/strong&gt;: Scene delegates take priority over app
 delegates for universal link routing.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16083"&gt;#16083&lt;/a&gt;)&lt;/li&gt;
@@ -5941,7 +5941,7 @@ utilizing scene delegates.
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where &lt;code dir="ltr" translate="no"&gt;NSSecureCoding&lt;/code&gt; was not enforced when
 archiving and unarchiving registration tokens in the keychain.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16511"&gt;#16511&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 13.1.0 - October 21, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_1310_-_october_21_2026</link><description>&lt;h3 data-text="A/B Testing" id="abtesting_v13_1_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;&lt;nobr&gt;A/B Testing&lt;/nobr&gt;&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 13.1.0 - October 21, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_1310_-_october_21_2026</link><description>&lt;h3 data-text="A/⁠B Testing" id="abtesting_v13_1_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;A/⁠B Testing&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Improved robustness when parsing malformed experiment payloads from
 the server. (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16728"&gt;#16728&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed an issue where Remote Config's &lt;code dir="ltr" translate="no"&gt;activate()&lt;/code&gt; completion could
@@ -5952,7 +5952,7 @@ experiments at background priority.
 accepted event names without the required &lt;code dir="ltr" translate="no"&gt;_&lt;/code&gt; prefix instead of falling back
 to the default name.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16785"&gt;#16785&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v13_1_0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase AI Logic" id="ai_v13_1_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;strong&gt;Public Preview&lt;/strong&gt;: Added &lt;code dir="ltr" translate="no"&gt;SpeechMetadata&lt;/code&gt; support to &lt;code dir="ltr" translate="no"&gt;TextPart&lt;/code&gt;
 for Gemini text-to-speech (TTS) models, enabling turn-level speaker routing in
 multi-speaker synthesis and sustained speech delivery styling. See the &lt;a href="https://firebase.google.com/docs/ai-logic/generate-speech"&gt;speech
@@ -6061,7 +6061,7 @@ unexpected JSON type.
 response." when the server sends SSE comment lines, such as the &lt;code dir="ltr" translate="no"&gt;: ping&lt;/code&gt;
 heartbeat emitted during long-running streaming functions.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16605"&gt;#16605&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v13_1_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v13_1_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Released the display gate and removed unconstructable messages so a
 card without images no longer blocks subsequent in-app messages.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16819"&gt;#16819&lt;/a&gt;)&lt;/li&gt;
@@ -6110,7 +6110,7 @@ compromised eMudhra intermediate CAs from the embedded trust store.
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; &lt;strong&gt;Security Update:&lt;/strong&gt; Removed root certificates associated with
 compromised eMudhra intermediate CAs from the embedded trust store.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16930"&gt;#16930&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Version 13.2.0 - November 16, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_1320_-_november_16_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v13_2_0" tabindex="-1"&gt;&lt;span class='\"notranslate\"'&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description></item><item><title>Version 13.2.0 - November 16, 2026</title><link>https://firebase.google.com/support/release-notes/ios#version_1320_-_november_16_2026</link><description>&lt;h3 data-text="Firebase AI Logic" id="ai_v13_2_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase AI Logic&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;GeminiLanguageModel&lt;/code&gt; now supports image input (the &lt;code dir="ltr" translate="no"&gt;vision&lt;/code&gt;
 capability). Prompts can include image attachments created from a &lt;code dir="ltr" translate="no"&gt;CGImage&lt;/code&gt;, a
 &lt;code dir="ltr" translate="no"&gt;CIImage&lt;/code&gt;, a &lt;code dir="ltr" translate="no"&gt;CVPixelBuffer&lt;/code&gt;, or a file URL; images from remote URLs aren't
@@ -6244,7 +6244,7 @@ cursor boundary.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16795"&gt;#16795&lt;/a&gt;)&lt;/li&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed a memory leak where &lt;code dir="ltr" translate="no"&gt;@FirestoreQuery&lt;/code&gt; kept its snapshot
 listener active after the view that owned it went away.&lt;/li&gt;
-&lt;/ul&gt;&lt;h3 data-text="Firebase In-App Messaging" id="inappmessaging_v13_2_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In-App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase In‑App Messaging" id="inappmessaging_v13_2_0" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase In‑App Messaging&lt;/span&gt;&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Improved robustness when parsing malformed in-app messaging campaign
 fetch responses, cached campaigns, and persisted impressions.
 (&lt;a href="//github.com/firebase/firebase-ios-sdk/issues/16728"&gt;#16728&lt;/a&gt;)&lt;/li&gt;
