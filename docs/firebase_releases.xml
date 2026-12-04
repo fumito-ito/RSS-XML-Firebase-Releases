@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Firebase Release Notes</title><link>https://firebase.google.com/support/releases</link><description>Latest updates and release notes for Firebase.</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Fri, 04 Dec 2026 03:51:17 +0000</lastBuildDate><item><title>Archived release notes</title><link>https://firebase.google.com/support/releases#archived-release-notes</link><description>&lt;p&gt;Release notes for 2016-2023 are in the
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Firebase Release Notes</title><link>https://firebase.google.com/support/releases</link><description>Latest updates and release notes for Firebase.</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><lastBuildDate>Fri, 04 Dec 2026 14:15:07 +0000</lastBuildDate><item><title>Archived release notes</title><link>https://firebase.google.com/support/releases#archived-release-notes</link><description>&lt;p&gt;Release notes for 2016-2023 are in the
 &lt;a href="/support/release-notes/archive/releases_archive"&gt;release notes archive&lt;/a&gt;.
 The following list links to each archived entry.&lt;/p&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a href="/support/release-notes/archive/releases_archive#december_17_2023" id="december_17_2023"&gt;December 17, 2023&lt;/a&gt;: &lt;a href="/support/release-notes/archive/releases_archive#cli-v13.0.2" id="cli-v13.0.2"&gt;&lt;span class="notranslate"&gt;Firebase&lt;/span&gt; CLI (v13.0.2)&lt;/a&gt;&lt;/li&gt;
@@ -7234,7 +7234,77 @@ fixes proxy, &lt;span class="notranslate"&gt;Cloud Firestore&lt;/span&gt; multi-
 secret logging issues.&lt;/p&gt;
 &lt;p&gt;To use the &lt;span class="notranslate"&gt;Firebase&lt;/span&gt; CLI in your development environment,
 &lt;a href="/docs/cli#setup_update_cli"&gt;set up or update the CLI&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>December 03, 2026</title><link>https://firebase.google.com/support/releases#december_03_2026</link><description>&lt;h3 data-text="Firebase CLI (v15.38.1)" id="cli-v15.38.1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase&lt;/span&gt; CLI (v15.38.1)&lt;/h3&gt;&lt;ul&gt;
+&lt;/ul&gt;</description><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>December 03, 2026</title><link>https://firebase.google.com/support/releases#december_03_2026</link><description>&lt;h3 data-text="Cloud Functions" id="cloudfunctions-python-070" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt;&lt;/h3&gt;&lt;p&gt;Version 0.7.0 of the &lt;span class="notranslate"&gt;Cloud Functions&lt;/span&gt; Python SDK (&lt;code dir="ltr" translate="no"&gt;firebase-functions&lt;/code&gt;)
+adds 2nd gen &lt;span class="notranslate"&gt;Firebase Authentication&lt;/span&gt; triggers and contains &lt;strong&gt;breaking changes&lt;/strong&gt;.
+Review these release notes carefully before upgrading.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Breaking changes&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;options.set_global_options()&lt;/code&gt; no longer sets &lt;code dir="ltr" translate="no"&gt;cpu&lt;/code&gt; by default.
+Previously, calling it without &lt;code dir="ltr" translate="no"&gt;cpu&lt;/code&gt; set &lt;code dir="ltr" translate="no"&gt;cpu="gcf_gen1"&lt;/code&gt;.
+&lt;ul&gt;
+&lt;li&gt;Impact: Functions now get the 2nd gen default of 1 vCPU and up to 80
+concurrent requests per instance, instead of a fractional CPU
+handling one request at a time. &lt;strong&gt;This changes cost and concurrency
+behavior&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Action Required: Make sure your code is safe to run concurrently, or
+pass &lt;code dir="ltr" translate="no"&gt;cpu="gcf_gen1"&lt;/code&gt; to &lt;code dir="ltr" translate="no"&gt;set_global_options()&lt;/code&gt; to keep the previous
+behavior. See
+&lt;a href="/docs/functions/manage-functions#override-CPU"&gt;Override CPU defaults&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;a href="/docs/functions/auth-blocking-events"&gt;Auth blocking function&lt;/a&gt;
+timestamps are now timezone-aware UTC &lt;code dir="ltr" translate="no"&gt;datetime&lt;/code&gt; objects. This applies to
+&lt;code dir="ltr" translate="no"&gt;AuthBlockingEvent.timestamp&lt;/code&gt; and to &lt;code dir="ltr" translate="no"&gt;metadata.creation_time&lt;/code&gt;,
+&lt;code dir="ltr" translate="no"&gt;metadata.last_sign_in_time&lt;/code&gt;, and &lt;code dir="ltr" translate="no"&gt;tokens_valid_after_time&lt;/code&gt; on the user
+record.
+&lt;ul&gt;
+&lt;li&gt;Impact: Comparing these values with naive &lt;code dir="ltr" translate="no"&gt;datetime&lt;/code&gt; objects raises a
+&lt;code dir="ltr" translate="no"&gt;TypeError&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Action Required: Compare against timezone-aware values, for example
+&lt;code dir="ltr" translate="no"&gt;datetime.now(timezone.utc)&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;AuthUserMetadata.creation_time&lt;/code&gt; is now optional
+(&lt;code dir="ltr" translate="no"&gt;datetime | None&lt;/code&gt;, defaulting to &lt;code dir="ltr" translate="no"&gt;None&lt;/code&gt;) because deletion events may omit
+creation metadata.
+&lt;ul&gt;
+&lt;li&gt;Impact: Existing blocking function code using strict type checking
+(&lt;code dir="ltr" translate="no"&gt;mypy&lt;/code&gt; or &lt;code dir="ltr" translate="no"&gt;pyright&lt;/code&gt;) may fail type checks when accessing
+&lt;code dir="ltr" translate="no"&gt;event.data.metadata.creation_time&lt;/code&gt; without a &lt;code dir="ltr" translate="no"&gt;None&lt;/code&gt; check.&lt;/li&gt;
+&lt;li&gt;Action Required: Check that &lt;code dir="ltr" translate="no"&gt;event.data.metadata.creation_time&lt;/code&gt; is not
+&lt;code dir="ltr" translate="no"&gt;None&lt;/code&gt; before reading or comparing it. See
+&lt;a href="/docs/functions/auth-blocking-events"&gt;Auth blocking triggers&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;AuthBlockingEvent&lt;/code&gt; now includes two new required fields:
+&lt;code dir="ltr" translate="no"&gt;auth_type&lt;/code&gt; and &lt;code dir="ltr" translate="no"&gt;resource&lt;/code&gt;. The project ID in &lt;code dir="ltr" translate="no"&gt;resource&lt;/code&gt; comes from
+&lt;code dir="ltr" translate="no"&gt;GCLOUD_PROJECT&lt;/code&gt; (automatically set by the &lt;span class="notranslate"&gt;Firebase&lt;/span&gt; CLI on deploy and in
+the emulator).
+&lt;ul&gt;
+&lt;li&gt;Impact: Code that constructs &lt;code dir="ltr" translate="no"&gt;AuthBlockingEvent&lt;/code&gt; directly (for example,
+in handler unit tests) fails if &lt;code dir="ltr" translate="no"&gt;auth_type&lt;/code&gt; or &lt;code dir="ltr" translate="no"&gt;resource&lt;/code&gt; is omitted.&lt;/li&gt;
+&lt;li&gt;Action Required: Pass &lt;code dir="ltr" translate="no"&gt;auth_type&lt;/code&gt; and &lt;code dir="ltr" translate="no"&gt;resource&lt;/code&gt; anywhere you construct
+&lt;code dir="ltr" translate="no"&gt;AuthBlockingEvent&lt;/code&gt; directly. See
+&lt;a href="/docs/functions/auth-blocking-events"&gt;Auth blocking triggers&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;span class="release-changed"&gt;&lt;/span&gt; &lt;code dir="ltr" translate="no"&gt;pubsub_fn.Message.data&lt;/code&gt; can now be &lt;code dir="ltr" translate="no"&gt;None&lt;/code&gt; for messages that
+have attributes but no body, and &lt;code dir="ltr" translate="no"&gt;Message.json&lt;/code&gt; returns &lt;code dir="ltr" translate="no"&gt;None&lt;/code&gt; for them.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Impact: Code that assumes &lt;code dir="ltr" translate="no"&gt;data&lt;/code&gt; is always a string can fail.&lt;/li&gt;
+&lt;li&gt;Action Required: Check for &lt;code dir="ltr" translate="no"&gt;None&lt;/code&gt; before reading &lt;code dir="ltr" translate="no"&gt;data&lt;/code&gt; or &lt;code dir="ltr" translate="no"&gt;json&lt;/code&gt;.
+See &lt;a href="/docs/functions/pubsub-events#access-pub/sub"&gt;Pub/Sub triggers&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added 2nd gen Authentication triggers &lt;code dir="ltr" translate="no"&gt;on_user_created&lt;/code&gt; and
+&lt;code dir="ltr" translate="no"&gt;on_user_deleted&lt;/code&gt; in &lt;code dir="ltr" translate="no"&gt;firebase_functions.identity_fn&lt;/code&gt;. You can scope them
+to a specific Identity Platform tenant with &lt;code dir="ltr" translate="no"&gt;tenant_id&lt;/code&gt;, or to the
+default project only with &lt;code dir="ltr" translate="no"&gt;identity_fn.IS_NOT_TENANT&lt;/code&gt;. To learn more, see
+&lt;a href="/docs/functions/auth-events"&gt;Firebase Authentication triggers&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for Python 3.14.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;span class="release-feature"&gt;&lt;/span&gt; Added support for Python 3.15.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;span class="release-deprecated"&gt;&lt;/span&gt; Python 3.10 is deprecated, but remains deployable until
+April 2027. To update your function's runtime to a supported Python version,
+see &lt;a href="/docs/functions/manage-functions#set-python"&gt;Set Python version&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Fixed &lt;code dir="ltr" translate="no"&gt;https_fn.on_request&lt;/code&gt; failing when &lt;code dir="ltr" translate="no"&gt;CorsOptions&lt;/code&gt; sets only
+one of &lt;code dir="ltr" translate="no"&gt;cors_origins&lt;/code&gt; or &lt;code dir="ltr" translate="no"&gt;cors_methods&lt;/code&gt;. Unset fields now use the
+flask-cors defaults.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;span class="release-fixed"&gt;&lt;/span&gt; Callable functions no longer log request field values when the
+request body is malformed.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;h3 data-text="Firebase CLI (v15.38.1)" id="cli-v15.38.1" tabindex="-1"&gt;&lt;span class="notranslate"&gt;Firebase&lt;/span&gt; CLI (v15.38.1)&lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;&lt;p&gt;&lt;span class="release-cli"&gt;&lt;/span&gt; The latest
 &lt;a href="/support/release-notes/cli#15.38.1"&gt;&lt;span class="notranslate"&gt;Firebase&lt;/span&gt; CLI (v15.38.1)&lt;/a&gt; is now
 available. This version fixes missing standalone binary assets from the
